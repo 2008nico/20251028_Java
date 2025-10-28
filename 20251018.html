@@ -1,0 +1,81 @@
+<html>
+    <head> 
+        <title>Esercitazione Pratica JavaScript - Array e Metodi</title>
+    </head>
+    <body>
+        <script>
+            //ESERCIZIO 1 - Creazione di array Crea un array di 5 numeri interi
+            var numeri = [1, 2, 3, 4, 5];
+            //stampo i numeri con il ciclo for 
+            for (var i = 0; i < numeri.length; i++) {
+                document.write(numeri[i] + "<br>");
+            }
+            //aggiungo un numero con push() 
+            numeri.push(6);
+            document.write("Dopo push: " + numeri + "<br>");
+            //rimuovo l'ultimo numero con pop()
+            numeri.pop();
+            document.write("Dopo pop: " + numeri + "<br>");
+
+            //ESERCIZIO 2-Ciclo for su array
+            //creo un array di 6 nomi
+            var nomi = ["Mario", "Luigi", "Peach", "Toad", "Yoshi", "Bowser"];
+            //stampo ogni nome in console preceduto dal suo indice
+            for (var i = 0; i < nomi.length; i++) {
+                document.write(i + ": " + nomi[i] + "<br>");
+            }
+            //ESERCIZIO 3 - Somma dei valori
+            //Creo un array di numeri
+            var numeri = [4, 7, 12, 5, 3];
+            //Uso un ciclo for per calcolare e stampare la somma di tutti gli elementi.
+            var somma = 0;
+            for (var i = 0; i < numeri.length; i++) {
+                somma += numeri[i];
+            }
+            document.write("La somma è: " + somma + "<br>");
+            //ESERCIZIO 4 - Filtrare e trasformare dati
+            let voti = [4, 6, 8, 5, 9, 7, 3];
+            //creo un array con solo voti maggiori di 6
+            let votiAlti = [];
+            for (let i = 0; i < voti.length; i++) {
+                if (voti[i] > 6) {
+                    votiAlti.push(voti[i]);
+                }
+            }
+            document.write("Voti maggiori di 6: " + votiAlti + "<br>");
+            //Uso .map() per trasformare i voti in giudizi testuali ("insufficiente", "sufficiente", "buono", "ottimo").
+            let giudizi = voti.map(function(voto) {
+                if (voto < 6) {
+                    return "insufficiente";
+                } else if (voto < 8) {
+                    return "sufficiente";
+                } else if (voto < 9) {
+                    return "buono";
+                } else {
+                    return "ottimo";
+                }
+            });
+            document.write("Giudizi: " + giudizi + "<br>");
+            //ESERCIZIO 5 - Ricerca di un elemento
+            let frutti = ["mela", "banana", "pera", "kiwi"];
+            //Chiedi all'utente (con prompt()) un frutto e controlla se è presente usando .includes()
+            let fruttoCercato = prompt("Inserisci un frutto:");
+            if (frutti.includes(fruttoCercato)) {
+                document.write(fruttoCercato + " è presente nell'array.<br>");
+            } else {
+                document.write(fruttoCercato + " non è presente nell'array.<br>");
+            }
+            //ESERCIZIO 6 - Combinazione finale
+            let studenti = [
+            { nome: "Luca", voto: 8 },
+            { nome: "Anna", voto: 5 },
+            { nome: "Marco", voto: 7 },
+            { nome: "Sara", voto: 9 },
+            ];
+            //1. Estrai solo i nomi degli studenti promossi (voto >= 6). 
+            
+            
+
+        </script>
+    </body>
+</html>
